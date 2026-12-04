@@ -339,3 +339,10 @@ SELECT * FROM noticia_tag;
  FROM categoria
  ORDER BY nome_categoria ASC 
  LIMIT 4;
+
+
+SELECT n.titulo, m.tipo_midia, m.legenda
+FROM midia_noticia m
+JOIN noticia n ON m.FK_noticia = n.id_noticia 
+WHERE m.tipo_midia = 'IMAGEM'
+ORDER BY m.tipo_midia ASC;
