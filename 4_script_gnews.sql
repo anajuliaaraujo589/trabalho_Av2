@@ -332,3 +332,10 @@ SELECT * FROM noticia_tag;
  FROM usuario
  WHERE tipo_perfil = 'JORNALISTA'
  ORDER BY nome ASC;
+
+
+
+ SELECT nome_categoria,slug
+ FROM categoria
+ ORDER BY nome_categoria ASC 
+ LIMIT 4;
